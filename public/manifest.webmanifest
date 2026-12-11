@@ -1,0 +1,22 @@
+
+{
+  "id": "/",
+  "name": "VoteTrack For Sufi",
+  "short_name": "VoteTrack",
+  "description": "Election Monitoring and Community Reporting in Bauchi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b2a5b",
+  "theme_color": "#0b2a5b",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
